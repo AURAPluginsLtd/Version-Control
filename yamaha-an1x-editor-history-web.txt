@@ -1,0 +1,7 @@
+<strong>Version 26.11.14</strong>
+
+[new] Official announcement of the Yamaha AN1x Editor and Librarian!
+
+Issues with Editor? <a href="https://auraplugins.com/my-account/tickets/">Open Support Ticket</a>
+Join our Yamaha AN1x Editor community over at <a href="https://discord.gg/TeG7ukYcVW">Discord</a>
+Want to support our development? <a href="https://auraplugins.com/?ff_landing=6">Buy us a coffee</a>
