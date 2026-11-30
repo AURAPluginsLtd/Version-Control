@@ -1,4 +1,4 @@
-Version    26.11.14                                                               2026-Nov-14
+Version                                                                               2027 Q1
 
 [new] Official announcement of the Yamaha AN1x Editor and Librarian!
 

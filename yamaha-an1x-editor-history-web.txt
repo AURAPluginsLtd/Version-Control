@@ -1,4 +1,4 @@
-<strong>Version 26.11.14 - In development</strong>
+<strong>In development</strong>
 
 [new] Official announcement of the Yamaha AN1x Editor and Librarian!
 
