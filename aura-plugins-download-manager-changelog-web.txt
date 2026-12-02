@@ -1,24 +1,12 @@
-<strong>Version 26.11.01</strong>
+<strong>Version 26.12.02</strong>
 
-[new] Initial Release.
-- Browse every AURA Plugins editor in one place, with search, oldest-to-latest sorting and Synthesizers, Effects and On Sale views.
-- Try any editor with a free demo, or install the full version of the editors you own. Each card shows the current and installed version.
-- Install AAX, Audio Unit (macOS), VST2, VST3, the standalone app and the user manual in one go, or pick only the formats you need.
-- Licenses for the editors you own are installed automatically.
-- Finds editors that are already installed, including ones installed before Download Manager, and checks installed files against the published builds.
-- Uninstall any format. When you remove the last one, choose to keep the editor's data folder, open it, or remove it.
-- Choose the default install formats and locations, where editor data is installed, and the text size.
-- Keep your editors up to date: Updates lists the editors that have a newer version, and one click updates every installed format. Install All installs or updates every editor at once.
-- Read each editor's changelog and specs, and see current sales and upgrade offers.
-- Write and edit reviews for the editors you own.
-- Support inside the app: search the Knowledge Base and FAQ, open tickets, read and reply to them, close or reopen them, and send email. The sidebar shows how many tickets are waiting for your reply.
-- Beta members get a BETA page to install beta builds and send feedback, and are told when a new beta is out. Apply or re-apply to a beta group in Preferences.
-- Stay signed in between launches. Password AutoFill works on macOS.
-- See your account details and your Registered computers with their last login, and reset machine IDs.
-- Sign out of this computer, or use Logout from all devices.
-- Minimize to the menu bar (macOS) or the system tray (Windows). Downloads and installs keep running.
-- Download Manager checks for its own updates at launch and installs a new version with one click.
-- Runs on macOS 10.14 or later and Windows 7 SP1 or later.
+[new] Yamaha AN1x Editor. It's in the catalog as a preorder with a blue Preorder badge, and the button opens the shop. On Manage, installs and demos stay greyed out with "Available at release" until it's released. Removing files that are already installed still works, and beta members can still install from BETA.
+[new] Hide my plugins and sorting. All Editors, Synthesizers and Effects have a Hide my plugins switch next to search, and the app remembers your choice. Lists start at Latest to oldest, and Oldest to latest is the other option.
+[new] Beta coming soon. A BETA row with nothing to install shows "Beta coming soon". That's AN1x, microKORG and MS2000 for now. Once a beta download is published in the store, its buttons appear after a Refresh or relaunch, with no app update needed.
+[new] Beta apply page. Apply opens /my-account/beta-apply/ for every product. Until a re-apply date has passed, the button reads "Re-apply after <date>" and stays disabled.
+
+[fixed] The BETA page fills in each version as it loads, so there's no need to switch tabs. If the files can't load, it says "Beta versions could not be loaded."
+[fixed] Refresh on BETA becomes clickable again as soon as it finishes, and you can press it again.
 
 Issues with Download Manager? Use the app to create tickets!
 Join our Discord community over at https://discord.gg/TeG7ukYcVW
