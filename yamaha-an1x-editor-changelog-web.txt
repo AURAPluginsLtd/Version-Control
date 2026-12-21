@@ -1,6 +1,6 @@
-<strong>In development</strong>
+<strong>Version 26.12.21</strong>
 
-[new] Official announcement of the Yamaha AN1x Editor and Librarian!
+[new] First BETA release candidate
 
 Issues with Editor? <a href="https://auraplugins.com/my-account/tickets/">Open Support Ticket</a>
 Join our Yamaha AN1x Editor community over at <a href="https://discord.gg/TeG7ukYcVW">Discord</a>
