@@ -1,0 +1,11 @@
+{
+  "schema": 2,
+  "builds": [
+    { "version": "26.12.21", "generated": "2026-12-21T06:36:11Z", "entries": [
+      {"slug":"yamaha-an1x-editor-pc-aax-beta","format":"aax","file":"Contents/x64/Yamaha AN1x Editor.aaxplugin","sha256":"5c25394da5d79d336f572a2accaeb6369f2b5440218da2e6120983c44652d7df"},
+      {"slug":"yamaha-an1x-editor-pc-app-beta","format":"app","file":"Yamaha AN1x Editor.exe","sha256":"0cda90f5200f632f6fc855ebbb96feedd19751a051a1d3f37b9ae9b7187315a3"},
+      {"slug":"yamaha-an1x-editor-pc-vst2-beta","format":"vst2","file":"Yamaha AN1x Editor.dll","sha256":"852e5e0e5ed890044d9d9aaeb489e7beea447aa4fbdafbdbcde2176ce877c8f1"},
+      {"slug":"yamaha-an1x-editor-pc-vst3-beta","format":"vst3","file":"Yamaha AN1x Editor.vst3","sha256":"5fbe0d03a4f1392223b28a75e074baf550ca76731f9de9fb6f0e7b7825f5da34"}
+    ]}
+  ]
+}

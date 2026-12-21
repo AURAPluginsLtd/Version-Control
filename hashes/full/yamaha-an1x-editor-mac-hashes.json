@@ -1,0 +1,12 @@
+{
+  "schema": 2,
+  "builds": [
+    { "version": "26.12.21", "generated": "2026-12-21T06:36:11Z", "entries": [
+      {"slug":"yamaha-an1x-editor-mac-aax-beta","format":"aax","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"f1a1b6d2ec1bc4754478c88cb78a97684c758d4999a09b8d880aa00939604674"},
+      {"slug":"yamaha-an1x-editor-mac-app-beta","format":"app","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"04b1728d998ecae201600e38e4ddc511f75893cd95bc56ffad91ee4ed3ebd86f"},
+      {"slug":"yamaha-an1x-editor-mac-au-beta","format":"au","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"f4a924c487c4e48342be37daad22fc6c924cdcd3cf708dd5ee4258ba12633435"},
+      {"slug":"yamaha-an1x-editor-mac-vst2-beta","format":"vst2","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"1fa85df1109c1a9a4c1d2b44c581c442ba2460e8952244a9fb361109fbbfbbd7"},
+      {"slug":"yamaha-an1x-editor-mac-vst3-beta","format":"vst3","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"87c1b24cc474ce0b5da353ae59add6913adedbf82ef9d1c12354524cb29ef3d9"}
+    ]}
+  ]
+}
