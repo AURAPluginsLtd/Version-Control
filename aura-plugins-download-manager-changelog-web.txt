@@ -1,12 +1,6 @@
-<strong>Version 26.12.02</strong>
+<strong>Version 26.12.23</strong>
 
-[new] Yamaha AN1x Editor. It's in the catalog as a preorder with a blue Preorder badge, and the button opens the shop. On Manage, installs and demos stay greyed out with "Available at release" until it's released. Removing files that are already installed still works, and beta members can still install from BETA.
-[new] Hide my plugins and sorting. All Editors, Synthesizers and Effects have a Hide my plugins switch next to search, and the app remembers your choice. Lists start at Latest to oldest, and Oldest to latest is the other option.
-[new] Beta coming soon. A BETA row with nothing to install shows "Beta coming soon". That's AN1x, microKORG and MS2000 for now. Once a beta download is published in the store, its buttons appear after a Refresh or relaunch, with no app update needed.
-[new] Beta apply page. Apply opens /my-account/beta-apply/ for every product. Until a re-apply date has passed, the button reads "Re-apply after <date>" and stays disabled.
-
-[fixed] The BETA page fills in each version as it loads, so there's no need to switch tabs. If the files can't load, it says "Beta versions could not be loaded."
-[fixed] Refresh on BETA becomes clickable again as soon as it finishes, and you can press it again.
+[fixed] BETA feedback works + missing fonts are installed in Shared Sources folder upon APP launch.
 
 Issues with Download Manager? Use the app to create tickets!
 Join our Discord community over at https://discord.gg/TeG7ukYcVW
