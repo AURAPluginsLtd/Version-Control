@@ -1,6 +1,6 @@
-Version    26.12.21                                                               2026-Dec-21
+Version    26.12.23                                                               2026-Dec-23
 
-[new] First BETA release candidate
+[new] Second BETA release candidate
 
 Issues with Editor? https://auraplugins.com/my-account/tickets/
 Join our Yamaha AN1x Editor community over at https://discord.gg/TeG7ukYcVW
