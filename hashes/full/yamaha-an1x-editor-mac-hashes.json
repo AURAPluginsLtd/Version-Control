@@ -9,11 +9,11 @@
       {"slug":"yamaha-an1x-editor-mac-vst3-beta","format":"vst3","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"87c1b24cc474ce0b5da353ae59add6913adedbf82ef9d1c12354524cb29ef3d9"}
     ]},
     { "version": "26.12.23", "generated": "2026-12-23T21:54:13Z", "entries": [
-      {"slug":"yamaha-an1x-editor-mac-aax-beta","format":"aax","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"2c91f64fc73825e338b07852f2f5d50f3b9516802a393677743ef49723a07cb7"},
-      {"slug":"yamaha-an1x-editor-mac-app-beta","format":"app","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"b2edbb2199dc4b667819ae9809f340405a1c02ea36bc8f1220e7a3f6d73f01b4"},
-      {"slug":"yamaha-an1x-editor-mac-au-beta","format":"au","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"4d5eb7aef70c8db3d9276798718826fc52040678082362d47ca80e8b91d7cba6"},
-      {"slug":"yamaha-an1x-editor-mac-vst2-beta","format":"vst2","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"8bd67e9b4ddfb4a8458a6d72bf53f43f76b58fecccff0a67fa09afc8c3d3d98d"},
-      {"slug":"yamaha-an1x-editor-mac-vst3-beta","format":"vst3","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"26d2b059672798ace940522920834ff36ba9bdfad5bc074d27cc41eadb616c3b"}
+      {"slug":"yamaha-an1x-editor-mac-aax-beta","format":"aax","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"9522f872699420059fa224271c8b4b2ff1b93d9cb5a046dce80cfc453a75838e"},
+      {"slug":"yamaha-an1x-editor-mac-app-beta","format":"app","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"058ec52b5ab5a22643aedd1609df2c0397d8f009416d0ee13b9c65e39e0a8702"},
+      {"slug":"yamaha-an1x-editor-mac-au-beta","format":"au","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"7a36f94d884f7b0ad612bd4853666b1fd2d59ab22e1df8e71d6c76226e1aff68"},
+      {"slug":"yamaha-an1x-editor-mac-vst2-beta","format":"vst2","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"28a7c53fe9219e0a399baa16f2251c4c0ec5241b6d84c57514bde566e0eb2879"},
+      {"slug":"yamaha-an1x-editor-mac-vst3-beta","format":"vst3","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"aa8245348e3b7d230fb147a40d288be8ff36aa87a65eb9e4110de8fcdd2af95b"}
     ]}
   ]
 }

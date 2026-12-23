@@ -8,10 +8,10 @@
       {"slug":"yamaha-an1x-editor-pc-vst3-beta","format":"vst3","file":"Yamaha AN1x Editor.vst3","sha256":"5fbe0d03a4f1392223b28a75e074baf550ca76731f9de9fb6f0e7b7825f5da34"}
     ]},
     { "version": "26.12.23", "generated": "2026-12-23T21:46:31Z", "entries": [
-      {"slug":"yamaha-an1x-editor-pc-aax-beta","format":"aax","file":"Contents/x64/Yamaha AN1x Editor.aaxplugin","sha256":"4f49607d1ea85ac9f9ad777b8773945ce1107b81a6f90ab439b48e3415777f80"},
-      {"slug":"yamaha-an1x-editor-pc-app-beta","format":"app","file":"Yamaha AN1x Editor.exe","sha256":"191b546bb2ee515716e190943a8f4b600f045b84ca36b9db578025aaab3bc219"},
-      {"slug":"yamaha-an1x-editor-pc-vst2-beta","format":"vst2","file":"Yamaha AN1x Editor.dll","sha256":"d4916a6958aec5ae802ff8aa696fe2ec8c12331e9906cb4d4a09c39e5ce13511"},
-      {"slug":"yamaha-an1x-editor-pc-vst3-beta","format":"vst3","file":"Yamaha AN1x Editor.vst3","sha256":"b22fe337e1290304e6afe48172842bd9658ccb9a9ba35a25fb91d93c90cb86b2"}
+      {"slug":"yamaha-an1x-editor-pc-aax-beta","format":"aax","file":"Contents/x64/Yamaha AN1x Editor.aaxplugin","sha256":"8e2c4848eca80ee69bb8d1e9f370b2b570b166dc5012f80d1b85943a41cce0fb"},
+      {"slug":"yamaha-an1x-editor-pc-app-beta","format":"app","file":"Yamaha AN1x Editor.exe","sha256":"3676da4d8c5f8560c81cabcdee414b2ef743681a0327a3898ee262904c321ada"},
+      {"slug":"yamaha-an1x-editor-pc-vst2-beta","format":"vst2","file":"Yamaha AN1x Editor.dll","sha256":"9e7c20fe078fe23779cfa6eaae38fed0ae46ec142114a29f407737a7dc7bcb76"},
+      {"slug":"yamaha-an1x-editor-pc-vst3-beta","format":"vst3","file":"Yamaha AN1x Editor.vst3","sha256":"dc34c34be4238e23df2ea404f9a9d70996290dfdcc754f49786d6a219d558510"}
     ]}
   ]
 }
