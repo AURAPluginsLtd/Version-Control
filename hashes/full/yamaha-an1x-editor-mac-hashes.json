@@ -7,6 +7,13 @@
       {"slug":"yamaha-an1x-editor-mac-au-beta","format":"au","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"f4a924c487c4e48342be37daad22fc6c924cdcd3cf708dd5ee4258ba12633435"},
       {"slug":"yamaha-an1x-editor-mac-vst2-beta","format":"vst2","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"1fa85df1109c1a9a4c1d2b44c581c442ba2460e8952244a9fb361109fbbfbbd7"},
       {"slug":"yamaha-an1x-editor-mac-vst3-beta","format":"vst3","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"87c1b24cc474ce0b5da353ae59add6913adedbf82ef9d1c12354524cb29ef3d9"}
+    ]},
+    { "version": "26.12.23", "generated": "2026-12-23T21:54:13Z", "entries": [
+      {"slug":"yamaha-an1x-editor-mac-aax-beta","format":"aax","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"2c91f64fc73825e338b07852f2f5d50f3b9516802a393677743ef49723a07cb7"},
+      {"slug":"yamaha-an1x-editor-mac-app-beta","format":"app","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"b2edbb2199dc4b667819ae9809f340405a1c02ea36bc8f1220e7a3f6d73f01b4"},
+      {"slug":"yamaha-an1x-editor-mac-au-beta","format":"au","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"4d5eb7aef70c8db3d9276798718826fc52040678082362d47ca80e8b91d7cba6"},
+      {"slug":"yamaha-an1x-editor-mac-vst2-beta","format":"vst2","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"8bd67e9b4ddfb4a8458a6d72bf53f43f76b58fecccff0a67fa09afc8c3d3d98d"},
+      {"slug":"yamaha-an1x-editor-mac-vst3-beta","format":"vst3","file":"Contents/MacOS/Yamaha AN1x Editor","sha256":"26d2b059672798ace940522920834ff36ba9bdfad5bc074d27cc41eadb616c3b"}
     ]}
   ]
 }
